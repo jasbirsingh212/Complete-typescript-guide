@@ -24,3 +24,18 @@ type Drink = [string, boolean, number];
 const pepsi2: Drink = ['brown', true, 40]; 
 const sprite:Drink = ["tranparent", true, 50];
 const tea:Drink = ["black", false, 0];
+
+
+//=========================== why tuples=============================
+// There very little use case for this which we will explore later
+
+const carSpecs = [400, 3345];
+
+//Tuples: with not much meaningful values or props
+const carSpecs1 : [number, number] = [400, 3345];
+
+// More readable and meaningful props with objects
+const carSpecObj = {
+    horsePower: 400,
+    weight: 3345,
+}
