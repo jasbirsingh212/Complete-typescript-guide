@@ -70,7 +70,9 @@ const oldCivicReportable = {
   },
 };
 
-// This is same as above but with type annotation and solves the problem of name, year not in Vehicle inferce
+// This is same as above but with type annotation and
+// solves the problem of name, year not in Vehicle inferce
+
 // const oldCivicReportable: Reportable =  {
 //     name: "civic",
 //     year: 2000,
