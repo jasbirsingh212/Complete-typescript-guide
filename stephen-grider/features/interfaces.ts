@@ -55,8 +55,9 @@ const printComplexVehicle = (vehicle: ComplexVehicle): void => {
 
 printComplexVehicle(oldCivicComplex);
 
-// Refactoring  the Intefce above
 
+
+// Refactoring  the Intefce above
 interface Reportable {
   summary(): string;
 }
@@ -87,3 +88,19 @@ const printReportable = (item: Reportable): void => {
 };
 
 printReportable(oldCivicReportable);
+
+const drink = {
+    name: "tea",
+    sugar: 40,
+    summary() :string{
+        return `${this.name} has sugar: ${this.sugar} grams`
+    }
+}
+
+printReportable(drink);
+//Note: Above the code resuablility that we can use 
+// printReportable() with drink object as well as 
+//with oldCivicReportable object
+
+
+
