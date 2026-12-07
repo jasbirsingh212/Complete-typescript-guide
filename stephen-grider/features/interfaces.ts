@@ -28,7 +28,29 @@ const printVehicleUpdated = (vehicle: Vehicle): void => {
   console.log(`Name: ${vehicle.name}`);
   console.log(`Year: ${vehicle.year}`);
   console.log(`Broken? ${vehicle.broken}`);
-}
+};
 
 printVehicleUpdated(oldCivic);
 
+// interface with complex types and functions as properties
+interface ComplexVehicle {
+  name: string;
+  year: number;
+  broken: boolean;
+  summary(): string;
+}
+
+const oldCivicComplex: ComplexVehicle = {
+  name: "civic",
+  year: 2000,
+  broken: true,
+  summary(): string {
+    return `Name: ${this.name}, Year: ${this.year}, Broken? ${this.broken}`;
+  },
+};
+
+const printComplexVehicle = (vehicle: ComplexVehicle): void => {
+  console.log(vehicle.summary());
+};
+
+printComplexVehicle(oldCivicComplex);
