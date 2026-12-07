@@ -54,3 +54,34 @@ const printComplexVehicle = (vehicle: ComplexVehicle): void => {
 };
 
 printComplexVehicle(oldCivicComplex);
+
+// Refactoring  the Intefce above
+
+interface Reportable {
+  summary(): string;
+}
+
+const oldCivicReportable = {
+  name: "civic",
+  year: 2000,
+  broken: true,
+  summary(): string {
+    return `Name: ${this.name}, Year: ${this.year}, Broken? ${this.broken}`;
+  },
+};
+
+// This is same as above but with type annotation and solves the problem of name, year not in Vehicle inferce
+// const oldCivicReportable: Reportable =  {
+//     name: "civic",
+//     year: 2000,
+//     broken: true,
+//   summary(): string {
+//     return `Name: ${this.name}, Year: ${this.year}, Broken? ${this.broken}`;
+//   }
+// };
+
+const printReportable = (item: Reportable): void => {
+  console.log(item.summary());
+};
+
+printReportable(oldCivicReportable);
