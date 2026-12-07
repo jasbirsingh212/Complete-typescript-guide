@@ -16,3 +16,19 @@ const printVehicle = (vehicle: {
 };
 
 printVehicle(oldCivic);
+
+// fixing the function to use an interface instead of long type annotations
+interface Vehicle {
+  name: string;
+  year: number;
+  broken: boolean;
+}
+
+const printVehicleUpdated = (vehicle: Vehicle): void => {
+  console.log(`Name: ${vehicle.name}`);
+  console.log(`Year: ${vehicle.year}`);
+  console.log(`Broken? ${vehicle.broken}`);
+}
+
+printVehicleUpdated(oldCivic);
+
