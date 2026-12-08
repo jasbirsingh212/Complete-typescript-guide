@@ -26,6 +26,12 @@ class Vehicle1 {
 }
 
 class Car extends Vehicle1 {
+
+    //child class requires "super" method call to call parent class constructor
+    constructor(public wheels: number, color: string){
+        super(color);
+    }
+
   drive(): void {
     console.log("vroom");
     this.brake();
@@ -37,7 +43,8 @@ const vehicle1 = new Vehicle1("Blue");
 // vehicle1.honk();
 console.log(vehicle1.color);
 
-const car = new Car("orange");
+//const car = new Car("orange");
+const car = new Car(4, "orange");
 car.drive();
 
 //Modifiers with classes: Public, Private, Protected
