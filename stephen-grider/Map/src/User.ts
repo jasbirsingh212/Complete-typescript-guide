@@ -1,12 +1,19 @@
-import { faker } from '@faker-js/faker';
-
+import { faker } from "@faker-js/faker";
 
 class User {
-    name:string = "";
-    location: {
-        lat: number;
-        lng: number;
-    }  = {lat: 0, lng: 0}
+  name: string;
+  location: {
+    lat: number;
+    lng: number;
+  };
+
+  constructor() {
+    this.name = faker.person.firstName();
+    this.location = {
+      lat: faker.location.latitude(),
+      lng: faker.location.longitude(),
+    };
+  }
 }
 
-
+export default User;
